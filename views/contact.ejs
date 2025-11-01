@@ -1,0 +1,22 @@
+<%- include("partials/header") %>
+
+<section>
+  <h2>Contact Me</h2>
+
+  <% if (typeof success !== 'undefined' && success) { %>
+    <p class="success"><%= success %></p>
+  <% } %>
+
+  <% if (typeof error !== 'undefined' && error) { %>
+    <p class="error"><%= error %></p>
+  <% } %>
+
+  <form action="/send" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<%- include("partials/footer") %>
